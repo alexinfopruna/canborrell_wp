@@ -2,12 +2,13 @@
 /*
   Template Name: Input reserva
  */
-echo "----";die();
+
 exit();
 $result="";
 $rid="";
 $mobil="";
 if (isset($_POST['rid']) && isset($_POST['mobil'])){
+  echo "111";die();
   if (!defined('ROOT'))
   define('ROOT', "cb-reserves/taules/");
 
@@ -87,6 +88,7 @@ exit();
  * 
  * 
  */
+  echo "222";die();
 
 global $sitepress;
 $lang = $sitepress->get_current_language();
