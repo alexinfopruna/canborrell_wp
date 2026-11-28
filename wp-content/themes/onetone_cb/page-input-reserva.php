@@ -96,7 +96,6 @@ if (!isset($_GET['a'])) {
   //header("Location: /reservar/realizar-reserva/?lang=" . $lang);
   
 }
-                                  echo "222";die();
 
 get_header();
 
