@@ -3,7 +3,6 @@
   Template Name: Input reserva
  */
 
-exit();
 $result="";
 $rid="";
 $mobil="";
