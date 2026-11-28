@@ -222,7 +222,6 @@ $title = __($action_title[$accio], 'canborrell');
                                       $submit = __('Continue', 'canborrell');
                                       $id = __('Reservation ID', 'canborrell');
                                       $phone = __('Phone number', 'canborrell');
-                                                                        echo "222";die();
 
                                       ?>
                                       
