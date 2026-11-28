@@ -211,7 +211,8 @@ $title = __($action_title[$_GET['a']], 'canborrell');
                                       $submit = __('Continue', 'canborrell');
                                       $id = __('Reservation ID', 'canborrell');
                                       $phone = __('Phone number', 'canborrell');
-                                      
+                                                                        echo "222";die();
+
                                       ?>
                                       
                                 
@@ -246,7 +247,6 @@ $title = __($action_title[$_GET['a']], 'canborrell');
                                   if (comments_open()) :
                                     comments_template();
                                   endif;
-                                  echo "222";die();
                                   ?>
                               </div>
                               <!--Comments End-->
