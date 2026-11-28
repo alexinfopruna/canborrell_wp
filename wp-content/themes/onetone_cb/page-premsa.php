@@ -131,7 +131,7 @@ $container_css .= 'padding-bottom:'.$padding_bottom.';';
                               }else{
                                 $updir = wp_upload_dir();
                                 $dir = $updir['baseurl'].'/premsa/' . $meta['file'][0];
-                                $dir='/view-document/?doc=docs.google.com/gview?url=http://can-borrell.com/wp-content/uploads/premsa/'.$meta['file'][0].'&embedded=true';
+                                $dir='/view-document/?doc=docs.google.com/gview?url=http://www.can-borrell.com/wp-content/uploads/premsa/'.$meta['file'][0].'&embedded=true';
                               }
                                 ?>
                                           <li>
