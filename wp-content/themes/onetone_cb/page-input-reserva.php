@@ -96,6 +96,17 @@ if (!isset($_GET['a'])) {
   //header("Location: /reservar/realizar-reserva/?lang=" . $lang);
   
 }
+$accio = $_GET['a'];
+if (($_GET['a'] ?? '') === 'edit') {
+    $modeEdicio = true;
+    unset($_GET['a'], $_REQUEST['a']);
+
+    // Reconstrueix REQUEST_URI sense el paràmetre
+    $path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+    $query = http_build_query($_GET);
+    $_SERVER['REQUEST_URI'] = $path . ($query ? '?' . $query : '');
+    $_SERVER['QUERY_STRING'] = $query;
+}
 
 get_header();
 
@@ -135,7 +146,7 @@ if ($padding_bottom)
 $action_title['edit'] = 'Edit reservation';
 $action_title['cancel'] = 'Cancel reservation';
 $action_title['pay'] = 'Reservation payment';
-$title = __($action_title[$_GET['a']], 'canborrell');
+$title = __($action_title[$accio], 'canborrell');
 ?>
 
 <script  type='text/javascript' src='https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.15.1/jquery.validate.min.js'></script>
@@ -221,7 +232,7 @@ $title = __($action_title[$_GET['a']], 'canborrell');
                                       <form id="input-reserva" method="post" >
                                           <label for="rid"><?php echo $id ?></label>
                                           <input name="lang" type="hidden" id="lang" value="<?php echo $lang ?>">
-                                          <input name="accio" type="hidden" id="accio" value="<?php echo $_GET['a'] ?>">
+                                          <input name="accio" type="hidden" id="accio" value="<?php echo $accio ?>">
                                           <input name="rid" type="number" value="<?php echo $rid ?>" id="rid" required data-msg-required="<?php echo $required ?>" data-msg-email="<?php echo $number ?>">
                                           <br>
                                           <label for="mobil"><?php echo $phone ?></label>
