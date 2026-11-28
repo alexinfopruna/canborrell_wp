@@ -246,7 +246,7 @@ $title = __($action_title[$_GET['a']], 'canborrell');
                                   if (comments_open()) :
                                     comments_template();
                                   endif;
-                                  
+                                  echo "222";die();
                                   ?>
                               </div>
                               <!--Comments End-->
@@ -267,8 +267,7 @@ $title = __($action_title[$_GET['a']], 'canborrell');
                   <div class="col-aside-right">
                       <?php get_sidebar('pageright'); ?>
                   </div>
-                <?php                         echo "222";die();
-endif; ?>
+                <?php  endif; ?>
             </div>
         </div>
     </div>
