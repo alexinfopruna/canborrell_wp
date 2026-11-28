@@ -131,7 +131,6 @@ if ($padding_top)
 if ($padding_bottom)
   $container_css .= 'padding-bottom:' . $padding_bottom . ';';
 
-  echo "222";die();
 
 $action_title['edit'] = 'Edit reservation';
 $action_title['cancel'] = 'Cancel reservation';
@@ -172,6 +171,9 @@ $title = __($action_title[$_GET['a']], 'canborrell');
                   <h1>
                       <?php
                       echo $title;
+
+                        echo "222";die();
+
                       //
                       //
           //the_title();
