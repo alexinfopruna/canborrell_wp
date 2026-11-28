@@ -2,7 +2,8 @@
 /*
   Template Name: Input reserva
  */
-
+echo "----";die();
+exit();
 $result="";
 $rid="";
 $mobil="";
@@ -14,7 +15,7 @@ define('USR_FORM_WEB', 3); //ES LA ID D'USUARI (admin) ANONIM QUE CREA RESERVA O
 
 require_once(ROOT . '../reservar/' . "Gestor_form.php");
 $gestorf = new Gestor_form();
-echo "AKI";die();
+
 /**/
 
 if (intval($_POST['rid'])< SEPARADOR_ID_RESERVES) {
