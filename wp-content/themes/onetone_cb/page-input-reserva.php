@@ -7,7 +7,7 @@ $result="";
 $rid="";
 $mobil="";
 if (isset($_POST['rid']) && isset($_POST['mobil'])){
-  echo "111";die();
+
   if (!defined('ROOT'))
   define('ROOT', "cb-reserves/taules/");
 
@@ -87,7 +87,7 @@ exit();
  * 
  * 
  */
-  echo "222";die();
+
 
 global $sitepress;
 $lang = $sitepress->get_current_language();
@@ -98,7 +98,7 @@ if (!isset($_GET['a'])) {
 }
 
 get_header();
-
+  echo "222";die();
 //the_post();
 //global $post;
 //print_r($post);die();
