@@ -97,7 +97,7 @@ if (!isset($_GET['a'])) {
   
 }
 $accio = $_GET['a'];
-if (isset($_GET['a'] ) {
+if (isset($_GET['a'] )) {
     unset($_GET['a'], $_REQUEST['a']);
 
     // Reconstrueix REQUEST_URI sense el paràmetre
