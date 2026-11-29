@@ -30,6 +30,14 @@ function process_post() {
 }
 */
 
+add_filter('rest_endpoints', function ($endpoints) {
+    if (!is_user_logged_in()) {
+        unset($endpoints['/wp/v2/users']);
+        unset($endpoints['/wp/v2/users/(?P<id>[\d]+)']);
+    }
+    return $endpoints;
+});
+
 add_filter('icl_set_current_language', 'my_icl_set_current_language');
 
 function my_icl_set_current_language($lang) {
