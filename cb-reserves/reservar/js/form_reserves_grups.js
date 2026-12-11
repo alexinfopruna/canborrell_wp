@@ -714,14 +714,16 @@ function updateMenus() {
         $("#carta_MENUS tr").hide();
         $("#carta_MENUS tr[producte_id=2001]").show(); //N3
         $("#carta_MENUS tr[producte_id=2003]").show(); //N3
-        $("#carta_MENUS tr[producte_id=2012]").show(); //N3
-        $("#carta_MENUS tr[producte_id=2007]").show(); //N3
+        $("#carta_MENUS tr[producte_id=2037]").show(); //N3
+        $("#carta_MENUS tr[producte_id=2036]").show(); //N3
+        //$("#carta_MENUS tr[producte_id=2012]").show(); //N3
+        //$("#carta_MENUS tr[producte_id=2007]").show(); //N3
 
         $("#carta_ tr").hide();
         $("#carta_ tr[producte_id=2001]").show(); //N3
         $("#carta_ tr[producte_id=2003]").show(); //N3
-        $("#carta_ tr[producte_id=2012]").show(); //N3
-        $("#carta_ tr[producte_id=2007]").show(); //N3
+        //$("#carta_ tr[producte_id=2012]").show(); //N3
+        //$("#carta_ tr[producte_id=2007]").show(); //N3
 
     }else{    
         $(".col-isqui-carta .info.caixa").html(l("INFO_CARTA"));
