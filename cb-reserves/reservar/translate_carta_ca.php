@@ -165,7 +165,7 @@ $translate['Xoriço Cular 1/2 Ració'] = 'Xoriço Cular 1/2 Ració';
 //$translate['XORIÇO'] = 'Xoriço Cular';
 $translate['XORIÇO'] = 'Xoriço';
 $translate['YLLERA - CASTELLA I LLEÓ-'] = 'Ramon Bilbao Rioja criança';
-
+$translate['Menu grupos nº 2'] = 'Menú nº2';
  
 require_once('translate.php');
 ?>
