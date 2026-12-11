@@ -1395,7 +1395,7 @@ EOHTML;
 <!-- *********      GESTOR::loadJQuery      ********** -->            
 <!-- ************************************************* -->            
 <!-- ************************************************* -->            
-<!--
+<!---->
 
 <script  type="text/javascript" src="//code.jquery.com/jquery-{$jqversion}.min.js"></script>
  
@@ -1406,7 +1406,7 @@ EOHTML;
         document.write(unescape("%3Cscript  type='text/javascript' src='{$ROOT}js/jquery-ui-{$uiversion}.custom/js/jquery-ui-{$uiversion}.custom.min.js' type='text/javascript'%3E%3C/script%3E"));
     };
 </script>       
--->                    
+                    
 <!-- ************************************************* -->            
 <!-- ************************************************* -->            
 <!-- ************************************************* -->            
